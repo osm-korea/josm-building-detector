@@ -1,0 +1,59 @@
+name: Build plugin JAR
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/build-jar.yml
+      - src/**
+      - tools/CompileTranslations.java
+      - Makefile
+      - manifest.mf
+      - LICENSE
+      - THIRD_PARTY_NOTICES.md
+      - licenses/**
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Download and verify build dependencies
+        shell: bash
+        run: |
+          mkdir -p build/dependencies
+          cd build/dependencies
+          curl_options=(--fail --location --silent --show-error --retry 3)
+          curl "${curl_options[@]}" --output josm.jar \
+            'https://josm.openstreetmap.de/download/josm-snapshot-19678.jar'
+          curl "${curl_options[@]}" --output jts.jar \
+            'https://josm.openstreetmap.de/osmsvn/!svn/bc/36505/applications/editors/josm/dist/jts.jar'
+          curl "${curl_options[@]}" --output onnxruntime-1.32.0.jar \
+            'https://repo.maven.apache.org/maven2/com/microsoft/onnxruntime/onnxruntime/1.32.0/onnxruntime-1.32.0.jar'
+          sha256sum --check <<'CHECKSUMS'
+          9bae2b2b105002e4a948441a7e8a5fa4c184f7cfddd031d9a64d18a8d6d645fd  josm.jar
+          67840d6f584e3dcf2d69a06585618de15cc2560415535ecbd38e9c2d50fbb6b1  jts.jar
+          5f14563a52ac9dd5166c18b18ce837fd7589d4834e76e4e552c7b053d4b0538c  onnxruntime-1.32.0.jar
+          CHECKSUMS
+
+      - name: Build and test the plugin
+        run: make check JOSM_JAR=build/dependencies/josm.jar JTS_JAR=build/dependencies/jts.jar
+
+      - name: Upload buildingdetector.jar
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: build/buildingdetector.jar
+          archive: false
+          if-no-files-found: error
