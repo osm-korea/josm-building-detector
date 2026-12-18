@@ -1,0 +1,235 @@
+# English source<TAB>Korean translation
+# Plurals: English singular<TAB>English plural<TAB>Korean translation
+
+# Building detection and candidate editing
+Detect Buildings from Imagery…	영상에서 건물 인식…
+Run a local model on the top visible raster layer	맨 위에 보이는 래스터 영상에 로컬 모델을 실행합니다.
+A building detection or tuning job is already running.	건물 인식 또는 튜닝이 이미 실행 중입니다.
+Open an aerial imagery layer first.	먼저 항공사진 레이어를 여세요.
+Open a visible aerial TMS, WMS or WMTS raster layer.	항공사진 TMS, WMS 또는 WMTS 래스터 레이어를 열고 켜세요.
+Manage Building Detection Models…	건물 인식 모델 관리…
+Manage Building Detection Models	건물 인식 모델 관리
+Model	모델
+Status	상태
+File Size	파일 크기
+Other GPU	기타 GPU
+Installed	설치됨
+Not installed	설치되지 않음
+Operating system: {0}	운영체제: {0}
+CPU:	CPU:
+GPU:	GPU:
+Install GPU Runtime	GPU 런타임 설치
+Remove GPU Runtime	GPU 런타임 제거
+Remove	제거
+Remove the GPU runtime from this computer?	이 컴퓨터에서 GPU 런타임을 제거할까요?
+Could not remove the GPU runtime. {0}	GPU 런타임을 제거하지 못했습니다. {0}
+Removal pending	제거 대기 중
+Restart JOSM to finish removing the GPU runtime.	GPU 런타임 제거를 완료하려면 JOSM을 다시 시작하세요.
+GPU runtime	GPU 런타임
+Checking…	확인 중…
+Unsupported on this system	이 환경에서 미지원
+Runtime files invalid	런타임 파일 검증 실패
+Ready ({0})	사용 가능 ({0})
+Unavailable	사용 불가능
+Available	사용 가능
+WebGPU found no compatible GPU.	WebGPU에서 사용할 수 있는 GPU를 찾지 못했습니다.
+No GPU runtime package is available for this system.	이 환경에 맞는 GPU 런타임 패키지가 없습니다.
+The GPU runtime files failed verification.	GPU 런타임 파일을 검증하지 못했습니다.
+Missing file in GPU runtime package | {0}	GPU 런타임 패키지에 파일이 없습니다 | {0}
+Install	설치
+Delete…	삭제…
+Open Model Folder	모델 폴더 열기
+Downloading {0} | {1}%	{0} 다운로드 중 | {1}%
+Cancelling…	취소하는 중…
+Delete the local model {0}?	이 컴퓨터에서 {0} 모델을 삭제할까요?
+Could not install {0}. {1}	{0} 모델을 설치하지 못했습니다. {1}
+Could not delete {0}. {1}	{0} 모델을 삭제하지 못했습니다. {1}
+Could not open the model folder {0}. {1}	모델 폴더 {0}을 열지 못했습니다. {1}
+The download server returned HTTP {0}.	다운로드 서버가 HTTP {0}으로 응답했습니다.
+The downloaded file did not match the expected size or checksum.	다운로드한 파일의 크기 또는 체크섬이 예상 값과 일치하지 않습니다.
+{0} GB	{0}GB
+{0} MB	{0}MB
+Building Detection	건물 인식
+Detecting buildings…	건물을 인식하는 중…
+Preparing imagery…	영상을 준비하는 중…
+Refining outlines…	건물 윤곽을 보정하는 중…
+No complete new buildings were found in the loaded imagery.	불러온 영상에서 전체 윤곽이 보이는 새 건물을 찾지 못했습니다.
+Add Selected Building Candidates	선택한 건물 후보 추가
+Move selected footprints to an editing layer	선택한 건물 윤곽을 편집 레이어로 옮깁니다.
+Remove transferred building candidates	옮긴 건물 후보 제거
+The candidate layer is locked.	건물 후보 레이어가 잠겨 있습니다.
+The original editing layer is locked.	원래 편집 레이어가 잠겨 있습니다.
+No selected footprints can be added. Check for overlaps or invalid outlines.	선택한 윤곽 중 추가할 수 있는 것이 없습니다. 윤곽이 겹치거나 잘못됐는지 확인하세요.
+Detected buildings	인식한 건물
+Added {0} buildings. Skipped {1}.	건물 {0}개를 추가하고 {1}개를 건너뛰었습니다.
+Building detection could not finish. {0}	건물 인식을 완료하지 못했습니다. {0}
+Add detected buildings	인식한 건물 추가
+Building Detection Results	건물 인식 결과
+{0} outline had no suitable right-angled fit.	{0} outlines had no suitable right-angled fit.	윤곽 {0}개를 적절한 직각 형태로 보정하지 못했습니다.
+{0} candidate. Select its outline and press {1}.	{0} candidates. Select the outlines you approve and press {1}.	건물 후보 {0}개를 찾았습니다. 사용할 윤곽을 선택하고 {1} 키를 누르세요.
+Unexpected output dimensions for {0}.	{0}의 출력 크기가 예상과 다릅니다.
+Unexpected output type for {0}.	{0}의 출력 형식이 예상과 다릅니다.
+Cannot determine the ground scale of the map view.	현재 지도 화면의 지상 해상도를 계산할 수 없습니다.
+
+# Detection settings
+Detect	인식
+Cancel	취소
+Minimum area (px²)	최소 면적(px²)
+Discard footprints covering fewer square pixels in the image.	영상에서 이 픽셀 면적보다 작은 건물 윤곽을 제외합니다.
+Minimum area (m²)	최소 면적(m²)
+Discard footprints smaller than this ground area.	지상 면적이 이 값보다 작은 건물 윤곽을 제외합니다.
+Use ground area (m²)	지상 면적 사용(m²)
+Hole rejection threshold (%)	구멍 탈락 기준(%)
+Discard a footprint when its enclosed holes cover at least this percentage of the area inside its outer boundary. Fill smaller holes.	외곽선 안의 전체 면적 대비 내부 구멍의 합계 비율이 이 값 이상이면 후보를 제외합니다. 그 미만이면 구멍을 메웁니다.
+Choose a fixed TMS zoom or a level relative to the current imagery zoom.	고정 TMS 줌 또는 현재 영상 줌을 기준으로 한 상대 레벨을 선택합니다.
+Inference CPU threads	추론 CPU 스레드 수
+CPU threads used by the local model during inference.	로컬 모델이 추론에 사용할 CPU 스레드 수입니다.
+Enter a whole number of CPU threads from 1 to {0}.	CPU 스레드 수를 1에서 {0} 사이의 정수로 입력하세요.
+Minimum wall length (m)	최소 벽 길이(m)
+Every wall in the final outline must be at least this long on the ground.	최종 윤곽의 모든 벽은 지상에서 이 길이 이상이어야 합니다.
+Wall fitting tolerance (m)	벽 보정 공차(m)
+Higher values let the outline fitting move walls farther to absorb irregularities.	값을 높이면 울퉁불퉁한 윤곽을 다듬을 때 벽을 더 멀리 옮길 수 있습니다.
+Rectangle overlap (%)	직사각형 최소 겹침률(%)
+Minimum intersection divided by union between a rectangle and the detected outline.	직사각형 후보와 탐지 윤곽의 합집합 면적 대비 교집합 면적의 최소 비율입니다.
+Concave footprint overlap (%)	오목한 윤곽 최소 겹침률(%)
+Minimum intersection divided by union between a concave fit and the detected outline.	오목한 후보와 탐지 윤곽의 합집합 면적 대비 교집합 면적의 최소 비율입니다.
+Maximum building vertices	건물 최대 꼭짓점 수
+Limit the number of corners in the final right-angled outline.	최종 직각 윤곽의 최대 꼭짓점 수를 제한합니다.
+Enter an even maximum vertex count from {0} to {1}.	최대 꼭짓점 수는 {0}에서 {1} 사이의 짝수로 입력하세요.
+Maximum area change (%)	최대 면적 변화율(%)
+Largest allowed increase or decrease in footprint area during fitting.	윤곽 보정 시 허용하는 최대 면적 증감 비율입니다.
+Adjustable neighbor overlap (%)	겹침 조정 허용 비율(%)
+Shrink overlapping buildings when the shared area is at most this percentage of either building.	겹친 면적이 두 건물 중 하나의 면적 대비 이 비율 이하면 두 윤곽을 축소합니다.
+Gap after overlap adjustment (m)	겹침 조정 후 최소 간격(m)
+Minimum distance between the two outlines after shrinking overlapping buildings.	서로 겹치는 건물을 축소한 뒤 두 윤곽 사이에 확보할 최소 거리입니다.
+Imagery: {0}	영상 레이어 {0}
+Local model	로컬 모델
+Hardware acceleration	하드웨어 가속
+Building confidence (%)	건물 탐지 신뢰도(%)
+Only image pixels at or above this model score are treated as buildings.	모델 점수가 이 기준 이상인 영상 픽셀을 건물로 간주합니다.
+Imagery input	입력 영상
+Right-angle fitting	직각 보정
+Reset defaults	기본값 복원
+Enter a value from {0} to {1} for {2}.	{2} 항목에 {0}에서 {1} 사이의 값을 입력하세요.
+
+# Expert mode and tuning samples
+Building Detector Tuning	건물 인식 튜닝
+Add Tuning Sample…	튜닝 샘플 추가…
+Manage Tuning Samples…	튜닝 샘플 관리…
+Manage Tuning Samples	튜닝 샘플 관리
+Delete Selected Sample…	선택한 샘플 삭제…
+Delete	삭제
+No saved tuning samples.	저장된 튜닝 샘플이 없습니다.
+Permanently delete tuning sample {0}?	튜닝 샘플 ‘{0}’을 영구 삭제할까요?
+Delete Tuning Sample	튜닝 샘플 삭제
+Could not delete tuning sample {0}. {1}	튜닝 샘플 {0}을 삭제할 수 없습니다. {1}
+The selected file is not a saved tuning sample.	선택한 파일은 저장된 튜닝 샘플이 아닙니다.
+Unsupported sample format	지원하지 않는 샘플 형식
+Unreadable sample	읽을 수 없는 샘플
+Sample group	샘플 그룹
+Ground-truth buildings	정답 건물 수
+Tune Models and Settings…	모델 및 설정 튜닝…
+Review Tuning Results…	튜닝 결과 검토…
+Open an OSM ground-truth layer first. An empty layer can mark a reviewed area with no buildings.	먼저 정답 OSM 레이어를 여세요. 검수 영역에 건물이 없다면 빈 레이어를 사용할 수 있습니다.
+Whole visible map	현재 지도 화면 전체
+{0}, selected outline {1}	{0} | 선택한 윤곽 {1}
+All buildings in the chosen area have been reviewed.	선택한 영역의 모든 건물을 검수했습니다.
+Use Web Mercator (EPSG:3857) to save a tuning sample.	튜닝 샘플을 저장하려면 Web Mercator(EPSG:3857)를 사용하세요.
+Ground-truth layer	정답 레이어
+Reviewed area	검수 영역
+Sample name	샘플 이름
+Neighborhood or imagery group	지역 또는 영상 그룹
+Add Tuning Sample	튜닝 샘플 추가
+Enter a sample name and group, and confirm that the area was reviewed.	샘플 이름과 그룹을 입력하고 영역을 검수했는지 확인하세요.
+Sample saved with {0} scored buildings and {1} partial buildings excluded.	평가할 건물 {0}개를 샘플에 저장했습니다. 일부만 보이는 건물 {1}개를 제외했습니다.
+Add a reviewed sample first.	먼저 검수를 마친 샘플을 추가하세요.
+TMS zoom	TMS 줌
+Show a TMS imagery layer on top before tuning.	튜닝하려면 TMS 영상 레이어를 맨 위에 표시하세요.
+This TMS layer does not support zoom 17 or higher.	이 TMS 영상 레이어는 줌 17 이상을 지원하지 않습니다.
+Parameters to tune	튜닝할 항목
+Tune	튜닝
+Tune {0}	{0} 튜닝
+※ Unchecked values stay fixed as entered.	※ 체크를 해제한 항목은 입력한 값으로 고정합니다.
+Minimum footprint area	최소 건물 면적
+Skipping tuning sample {0} with an unsupported format.	지원하지 않는 형식의 튜닝 샘플 {0}을 건너뜁니다.
+Tuning CPU threads	튜닝 CPU 스레드 수
+Maximum CPU threads for inference and parallel tuning trials.	모델 추론과 여러 튜닝 조합의 병렬 평가에 사용할 최대 CPU 스레드 수입니다.
+Compare absolute zooms from z17 to the TMS layer's maximum.	z17부터 TMS 레이어가 지원하는 최대 줌까지 원본 타일을 비교합니다.
+Held-out group	별도 검증 그룹
+Search points per stage	단계당 탐색 점 수
+New parameter combinations per search stage for each model and tile level. The starting combination is counted separately.	모델과 타일 줌별로 각 탐색 단계에서 시험할 새 조합 수입니다. 시작 조합은 별도로 평가합니다.
+Enter a whole number of search points from 1 to {0}.	탐색 점 수를 1에서 {0} 사이의 정수로 입력하세요.
+Tuning priority	튜닝 우선순위
+Detection priority	탐지 우선순위
+Prioritize precision	정확도를 우선
+Balanced	균형
+Prioritize building recall	건물의 탐지율을 우선
+Prioritize IoU	IoU 우선
+Prioritize wall angles	벽 각도 우선
+Wall angle weight	벽 각도 가중치
+Use the smallest angle difference between the matched buildings' exterior walls.	일치한 건물 쌍의 외벽을 비교해 가장 작은 각도 차이를 사용합니다.
+Enter a tuning weight from {0}% to {1}%.	튜닝 가중치는 {0}%에서 {1}% 사이로 입력하세요.
+False positive weight {0}% | Missed building weight {1}%	오탐 가중치 {0}% | 미탐 가중치 {1}%
+IoU weight {0}% | Wall angle weight {1}%	IoU 가중치 {0}% | 벽 각도 가중치 {1}%
+Tune Models and Settings	모델 및 설정 튜닝
+Select at least one sample from the held-out group.	별도 검증 그룹에서 샘플을 하나 이상 선택하세요.
+Tuning building detection…	건물 인식 설정을 튜닝하는 중…
+Building tuning could not finish. {0}	건물 인식 튜닝을 완료하지 못했습니다. {0}
+Exploratory run without holdout	별도 검증 없이 탐색
+
+# Native TMS imagery and sample errors
+Displayed imagery	화면에 표시된 영상
+TMS z	TMS z(현재 레벨)
+TMS z−1	TMS z−1(한 단계 낮게)
+TMS z+1	TMS z+1(한 단계 높게)
+Fixed TMS zoom z{0}	고정 TMS 줌 z{0}
+TMS zoom z{0} is outside the supported range z{1}–z{2}.	TMS 줌 z{0}은 지원 범위(z{1}~z{2})를 벗어납니다.
+Native tile zoom requires a TMS imagery layer in Web Mercator (EPSG:3857).	원본 타일 줌을 사용하려면 Web Mercator(EPSG:3857) 투영의 TMS 영상 레이어가 필요합니다.
+Select a TMS imagery layer before loading native tiles.	원본 타일을 불러오기 전에 TMS 영상 레이어를 선택하세요.
+The imagery source cannot supply {0} at this map zoom.	현재 지도 확대 수준에서 영상 소스가 {0}을 제공할 수 없습니다.
+The current area extends outside the TMS tile grid.	현재 영역이 TMS 타일 범위를 벗어납니다.
+The area is too large for native tiles at z{0}. Reduce the map area and try again.	z{0}의 원본 타일을 불러오기에는 영역이 너무 넓습니다. 지도에 표시되는 범위를 줄이고 다시 시도하세요.
+No imagery tiles loaded at z{0}.	z{0}의 영상 타일을 불러오지 못했습니다.
+The native z{0} raster is outside the supported image size.	z{0} 원본 영상의 크기가 지원 범위를 벗어납니다.
+The TMS tile grid cannot be aligned with the current map projection.	TMS 타일 격자를 현재 지도 투영에 맞출 수 없습니다.
+The TMS source returned inconsistent tile dimensions at z{0}.	TMS 소스가 z{0}에서 서로 다른 크기의 타일을 반환했습니다.
+Capture a smaller area away from the antimeridian.	경도 ±180° 선을 피해서 더 작은 영역을 캡처하세요.
+The reviewed area is outside the map.	검수 영역이 현재 지도 화면 밖에 있습니다.
+Complete ground-truth building relation {0} before capture.	캡처하기 전에 정답 건물 관계 {0}의 구성원을 모두 불러오세요.
+Could not read tuning sample {0}.	튜닝 샘플 {0}을 읽을 수 없습니다.
+Ground-truth building {0} has an invalid outline.	정답 건물 {0}의 윤곽이 잘못됐습니다.
+There is no imagery in the common reviewed area.	공통 검수 영역에 사용할 수 있는 영상이 없습니다.
+Could not load tuning sample {0}.	튜닝 샘플 {0}을 불러오지 못했습니다.
+Could not load sample {0} at z{1}. {2}	샘플 {0}의 z{1} 타일을 불러오지 못했습니다. {2}
+The PNG encoder is unavailable.	PNG 인코더를 사용할 수 없습니다.
+The PNG image is invalid.	잘못된 PNG 이미지입니다.
+
+# Tuning progress and results
+Tuning requires a sample with at least one ground-truth building.	튜닝하려면 정답 건물이 하나 이상 들어 있는 샘플이 필요합니다.
+Overlapping samples must share a group. Check {0} and {1}.	범위가 겹치는 샘플은 같은 그룹에 있어야 합니다. {0} 및 {1}의 그룹을 확인하세요.
+The common native tile area must contain a ground-truth building.	모든 원본 타일 레벨의 공통 영역에 정답 건물이 하나 이상 있어야 합니다.
+Select a supported absolute TMS zoom.	지원하는 절대 TMS 줌을 선택하세요.
+TMS zooms unavailable for the selected samples: {0}	선택한 샘플에서 평가할 수 없었던 TMS 줌: {0}
+Include the baseline model in the tuning run.	튜닝에 기준 모델을 포함하세요.
+Building Tuning Results	건물 인식 튜닝 결과
+Apply Preset	사전 설정에 적용
+Close	닫기
+Baseline {0} | {1} | Score {2}	기준 {0} | {1} | 점수 {2}
+_:building detection preset\nPreset	사전 설정
+_:building detection preset\nRural	시골
+_:building detection preset\nOld Town	구도심
+_:building detection preset\nNew Town	신도시
+_:building detection preset\nCustom	사용자 지정
+Tuning result	튜닝 결과
+Save to preset	저장할 사전 설정
+Sample	샘플
+Green ground truth | Cyan matches | Red outlines for false positives | Yellow reviewed area	정답은 녹색 | 일치는 청록색 | 오탐은 빨간 윤곽선 | 검수 영역은 노란색
+Show rejected masks	탈락 마스크 표시
+Show rejected masks as translucent red areas.	탈락한 마스크를 반투명한 빨간색 영역으로 표시합니다.
+Matched {0} | Extra {1} | Missed {2} | Splits {3} | Merges {4}	일치 {0} | 오탐 {1} | 미탐 {2} | 분할 {3} | 병합 {4}
+Wall error {0} m | Mean wall angle difference {1} | Fit rejections across captured views {2} | {3} s/view	벽 경계 오차 {0}m | 평균 벽 각도 차이 {1} | 캡처 전체의 보정 탈락 {2}개 | 화면당 {3}초
+Confidence {0}% | Area {1} | Min. wall {2} m | Wall tolerance {3} m | IoU {4}% / {5}% | Area change {6}% | Hole threshold {7}%	신뢰도 {0}% | 면적 {1} | 최소 벽 {2}m | 벽 보정 공차 {3}m | IoU {4}% / {5}% | 면적 변화율 {6}% | 구멍 탈락 기준 {7}%
+Maximum vertices {0} | Adjustable overlap {1}% | Gap after adjustment {2} m	최대 꼭짓점 {0}개 | 겹침 조정 허용 {1}% | 조정 후 최소 간격 {2}m
+The held-out sample was evaluated only for the recommended preset.	이 별도 검증 샘플은 추천 프리셋으로만 평가했습니다.
+Saved the tuning result to {0}.	‘{0}’ 사전 설정에 튜닝 결과를 저장했습니다.
+{0} | {1} | Score {2}	{0} | {1} | 점수 {2}

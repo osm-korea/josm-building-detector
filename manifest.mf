@@ -1,0 +1,6 @@
+Plugin-Class: org.openstreetmap.josm.plugins.buildingdetector.BuildingDetectorPlugin
+Plugin-Description: Suggest editable building footprints from the visible aerial imagery using local ONNX models.
+ko_Plugin-Description: 로컬 ONNX 모델을 사용해 현재 항공 | 위성 영상에서 편집 가능한 건물 윤곽을 제안합니다.
+Plugin-Mainversion: 19678
+Plugin-Requires: jts
+Plugin-Version: 0.13.5
